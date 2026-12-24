@@ -397,6 +397,15 @@ abstract class AnimeHttpSource : AnimeCatalogueSource {
     }
 
     /**
+     * Create factory for MPVStreamable
+     *
+     * @since extensions-lib 18
+     * @return the factory for MPVStreamable or null if not supported.
+     * The lambda parameter is the uri
+     */
+    open fun createMPVStreamFactory(): ((String) -> MPVStreamable)? = throw Exception("Stub!")
+
+    /**
      * Sorts the hoster list. Override this according to the user's preference.
      * This function is called by the app and should not be called in the extension.
      *
