@@ -9,9 +9,9 @@ plugins {
     alias(libs.plugins.dokka)
 }
 
-val ver = "17"
+val ver = "18-rc1"
 version = ver
-group = "com.github.aniyomiorg"
+group = "com.github.animiruorg"
 
 android {
     compileSdk = 37
@@ -103,5 +103,5 @@ dokka {
 }
 
 mavenPublishing {
-    coordinates("com.github.aniyomiorg", "extensions-lib", "17")
+    coordinates("com.github.animiruorg", "extensions-lib", "18-rc1")
 }

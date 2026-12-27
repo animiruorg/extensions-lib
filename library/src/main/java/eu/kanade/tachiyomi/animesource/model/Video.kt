@@ -4,9 +4,18 @@ import kotlinx.serialization.json.JsonObject
 import okhttp3.Headers
 
 /**
- * A sub/dub track.
+ * A subtitle/audio track.
+ *
+ * @param url The url of the track
+ * @param lang The display title of the track. The language is also parsed from this
+ * @param ffmpegStreamArgs Additional ffmpeg options when downloading. Note that the downloader will
+ * already specify some args and that this applies to already downloaded resources.
  */
-data class Track(val url: String, val lang: String)
+data class Track(
+    val url: String,
+    val lang: String,
+    val ffmpegStreamArgs: List<Pair<String, String>> = emptyList(),
+)
 
 enum class ChapterType {
     Opening,
